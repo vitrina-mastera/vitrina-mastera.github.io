@@ -1,3 +1,3 @@
 Собрано из исходников витрин (site/vitrina, site/vitriny, site/krasnodar) скриптом site/tools/vitriny-vynos.py
-Коммит: cd65aee0b936
-Время: 2026-12-04 12:44 UTC
+Коммит: 261b156d9d77
+Время: 2026-12-05 18:36 UTC
